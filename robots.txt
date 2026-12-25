@@ -22,4 +22,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://lux-service.vercel.app/sitemap.xml
+Sitemap: https://lux-service-kz1.vercel.app/sitemap.xml
