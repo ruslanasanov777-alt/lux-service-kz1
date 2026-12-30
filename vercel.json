@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/pozharnaya-signalizatsiya-sks-shymkent/:path*",
+      "destination": "/sks-vols-shymkent/",
+      "permanent": true
+    }
+  ]
+}
